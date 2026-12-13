@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T00:12:26Z",
-  "madeCount": 3,
-  "recipeCount": 4,
+  "generatedAt": "2026-12-13T00:19:57Z",
+  "madeCount": 4,
+  "recipeCount": 5,
   "recipes": [
     {
       "contentHash": "a322e7d5bbedc2964997b4a64d751bf8f3a84b338bf19e3b7d19444ff71996a8",
@@ -109,6 +109,141 @@
       "tips": null,
       "title": "Chicken Noodle Soup",
       "updatedAt": "2026-11-22"
+    },
+    {
+      "contentHash": "524a5fcc9c769864abb462c1d519c0ae98df779c013bb0cf024657c6000a63a2",
+      "cookMinutes": 40,
+      "createdAt": "2026-12-12",
+      "description": "A thick, smoky chili of ground turkey, kidney beans and tomatoes, built on chipotles, chili powder and cumin. Topped with melted Mexican cheese and served with tortilla chips and sliced avocado.",
+      "id": "ground-turkey-chili",
+      "ingredients": [
+        {
+          "group": null,
+          "line": "4 tablespoons unsalted butter",
+          "name": "butter"
+        },
+        {
+          "group": null,
+          "line": "2 medium onions, grated on the large holes of a box grater (about 1\u00bd cups)",
+          "name": "onion"
+        },
+        {
+          "group": null,
+          "line": "2 large cloves garlic, minced or grated on a Microplane (about 4 teaspoons)",
+          "name": "garlic"
+        },
+        {
+          "group": null,
+          "line": "1 teaspoon dried oregano",
+          "name": "oregano"
+        },
+        {
+          "group": null,
+          "line": "Kosher salt",
+          "name": "salt"
+        },
+        {
+          "group": null,
+          "line": "2 chipotle chiles packed in adobo, finely chopped",
+          "name": "chipotle chile"
+        },
+        {
+          "group": null,
+          "line": "2 anchovy fillets, mashed to a paste with the back of a fork",
+          "name": "anchovy"
+        },
+        {
+          "group": null,
+          "line": "\u00bc cup chili powder",
+          "name": "chili powder"
+        },
+        {
+          "group": null,
+          "line": "1 tablespoon ground cumin",
+          "name": "cumin"
+        },
+        {
+          "group": null,
+          "line": "\u00bd cup tomato paste",
+          "name": "tomato paste"
+        },
+        {
+          "group": null,
+          "line": "2 pounds ground turkey",
+          "name": "ground turkey"
+        },
+        {
+          "group": null,
+          "line": "One 28-ounce can whole tomatoes, drained and chopped into \u00bd-inch pieces",
+          "name": "tomato"
+        },
+        {
+          "group": null,
+          "line": "One 15-ounce can red kidney beans, drained",
+          "name": "kidney bean"
+        },
+        {
+          "group": null,
+          "line": "1 cup homemade or low-sodium canned chicken stock, or water",
+          "name": "chicken broth"
+        },
+        {
+          "group": null,
+          "line": "2 to 3 tablespoons instant cornmeal (such as Maseca)",
+          "name": "cornmeal"
+        },
+        {
+          "group": null,
+          "line": "Freshly ground black pepper",
+          "name": "black pepper"
+        },
+        {
+          "group": "To serve",
+          "line": "Mexican cheese",
+          "name": "mexican cheese"
+        },
+        {
+          "group": "To serve",
+          "line": "Tortilla chips",
+          "name": "tortilla chip"
+        },
+        {
+          "group": "To serve",
+          "line": "Avocado",
+          "name": "avocado"
+        }
+      ],
+      "madeAt": "2026-12-12",
+      "notes": "Adapted from the book: ground turkey instead of ground chuck, chili powder instead of the chile paste, and no whiskey.",
+      "photo": "photo.jpg",
+      "photoPath": "recipes/ground-turkey-chili/photo.jpg",
+      "prepMinutes": null,
+      "schemaVersion": 1,
+      "servings": 4,
+      "source": "The Food Lab by J. Kenji L\u00f3pez-Alt, p. 262",
+      "sprite": "sprite.png",
+      "spritePath": "recipes/ground-turkey-chili/sprite.png",
+      "status": "made",
+      "steps": [
+        "Melt the butter in a large Dutch oven over medium-high heat.",
+        "Add the onions, garlic, oregano and a pinch of salt. Cook, stirring often, until the onions are light golden brown, about 5 minutes.",
+        "Add the chipotles, anchovies, chili powder and cumin and cook, stirring, until fragrant, about 1 minute.",
+        "Stir in the tomato paste and cook until evenly combined, about 1 minute.",
+        "Add the ground turkey and cook, breaking it up with a wooden spoon, until no longer pink, about 5 minutes. Don't try to brown it.",
+        "Stir in the tomatoes, beans, stock and cornmeal. Bring to a boil, then lower to a simmer and cook, stirring occasionally, until thickened and the flavors have developed, about 30 minutes.",
+        "Season to taste with salt and black pepper.",
+        "Top with Mexican cheese and serve with tortilla chips and sliced avocado."
+      ],
+      "tags": [
+        "dinner",
+        "turkey",
+        "chili",
+        "tex-mex",
+        "stovetop"
+      ],
+      "tips": null,
+      "title": "Ground Turkey Chili",
+      "updatedAt": "2026-12-12"
     },
     {
       "contentHash": "18fe3fe82435a764b390fc1f86043819d9ad8a2091c9b36fbdbcb6de0e33ccfa",
